@@ -27,12 +27,13 @@ Welcome to the Writing-Repository wiki!
 
 [raja.sibyala@gmail.com](mailto:raja.sibyala@gmail.com) 
 
-Youtube video
+Youtube video of Bruno mars album.
 
 <div align="left">
-        <a href="https://youtube.com/watch?v=MJ4IDRKIT1w">
-        <img src="https://img.youtube.com/vi/MJ4IDRKIT1w/o.jpg"style="width:100%;">
+        <a href="https://youtube.com/watch?v=ekr2nIex040">
+        <img src="https://img.youtube.com/vi/ekr2nIex040/o.jpg"style="width:100%;">
     </a>
 </div>
 
+Credits to Mr.287
 
