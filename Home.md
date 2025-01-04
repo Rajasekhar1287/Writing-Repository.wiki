@@ -31,7 +31,7 @@ Youtube video of Hyderabad tourism.
 
 <div align="left">
         <a href="https://youtube.com/watch?v=yR7YusHwAmQ">
-        <img src="https://img.youtube.com/vi/yR7YusHwAmQ/o.jpg"style="width:100%;">
+        <img src="https://img.youtube.com/vi/yR7YusHwAmQ/0.jpg"style="width:100%;">
     </a>
 </div>
 
